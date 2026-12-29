@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Studio from "./Studio.jsx";
 import Chat from "./Chat.jsx";
 import GIF from "gif.js/dist/gif.js";
 import gifWorker from "gif.js/dist/gif.worker.js?url";
@@ -201,6 +202,7 @@ export default function App() {
           now in HD, or as an animated GIF.
         </p>
       </header>
+      <Studio />
       <main className="layout">
         <section className="panel controls">
           <label>Mode</label>
