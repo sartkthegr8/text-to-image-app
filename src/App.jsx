@@ -1,10 +1,17 @@
 import { useState } from "react";
 import "./App.css";
+import Chat from "./Chat.jsx";
 import GIF from "gif.js/dist/gif.js";
 import gifWorker from "gif.js/dist/gif.worker.js?url";
 const DETAIL =
   ", ultra detailed, sharp focus, intricate details, high resolution, masterpiece quality, crisp textures";
 const STYLES = [
+  {
+    id: "realism-sd",
+    label: "📷 Realism (SD-style)",
+    suffix:
+      ", photorealistic portrait, natural skin texture, soft diffused light, shallow depth of field, RAW photo, lifelike details",
+  },
   {
     id: "realistic",
     label: "📸 Realistic",
@@ -302,6 +309,7 @@ export default function App() {
           )}
         </section>
       </main>
+      <Chat />
       {history.length > 0 && (
         <section className="history">
           <h2>History</h2>

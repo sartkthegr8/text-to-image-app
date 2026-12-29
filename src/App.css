@@ -249,3 +249,118 @@ footer {
   color: #94a3b8;
   margin-top: 34px;
 }
+.chatPanel {
+  margin-top: 28px;
+  background: #111827cc;
+  border: 1px solid #ffffff1f;
+  border-radius: 24px;
+  padding: 22px;
+  box-shadow: 0 24px 60px #0008;
+}
+.chatHead {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.chatHead h2 {
+  margin: 0;
+}
+.chatHead p {
+  margin: 4px 0 0;
+  color: #94a3b8;
+}
+.avatar {
+  font-size: 34px;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+}
+.chatBox {
+  max-height: 640px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 6px;
+}
+.bubbleRow {
+  display: flex;
+}
+.bubbleRow.user {
+  justify-content: flex-end;
+}
+.bubble {
+  max-width: 78%;
+  padding: 13px 16px;
+  border-radius: 20px;
+  line-height: 1.55;
+}
+.bubble p {
+  margin: 0;
+}
+.bubble.bot {
+  background: #ffffff14;
+  border: 1px solid #ffffff22;
+  border-bottom-left-radius: 6px;
+}
+.bubble.user {
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  border-bottom-right-radius: 6px;
+}
+.bubble img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  margin-top: 12px;
+  display: block;
+}
+.chatDl {
+  margin-top: 10px;
+}
+.typing span {
+  animation: blink 1s infinite;
+}
+.typing span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.typing span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+@keyframes blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+.chatInput {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+.chatInput input {
+  flex: 1;
+  padding: 15px 18px;
+  border-radius: 999px;
+  border: 1px solid #ffffff2a;
+  background: #020617;
+  color: #fff;
+  font: inherit;
+}
+.chatInput input:focus {
+  outline: 2px solid #a78bfa;
+}
+.chatInput button {
+  padding: 15px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7c3aed, #db2777);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+.chatInput button:disabled {
+  opacity: 0.5;
+}
